@@ -41,8 +41,6 @@ Yu, X., Liu, L., Sun, C., Jiang, Q., **Zhao, B.**, Zhang, Z., Yu, H., and Wang, 
 ======
 Sun, C., Liu, L., Li, R., Yu, X., Yu, H., **Zhao, B.**, Wang, G., Liu, J., Qiao, F., and Wang, B., 2021. Developing a common, flexible and efficient framework for weakly coupled ensemble data assimilation based on C-Coupler2.0, *Geoscientific Model Development*, 14, 2635-2657. [https://doi.org/10.5194/gmd-14-2635-2021](https://gmd.copernicus.org/articles/14/2635/2021/)
 
-Zhao, J., Yang, T., Shu, Q.， Shen, H., Tian, Z., Hao, G., **Zhao, B.**., 2021. Modelling the annual cycle of landfast ice near Zhongshan Station, East Antarctica. *Acta Oceanologica Sinica*, 40, 129–141. [https://doi.org/10.1007/s13131-021-1727-0](https://link.springer.com/article/10.1007/s13131-021-1727-0).
-
 Zhao, C., Wang, G., Zhang, M., Wang, G., de With, G., Bezhenar, R., Maderich, V., Xia, C., **Zhao, B.**, et al., 2021. Transport and dispersion of tritium from the radioactive water of the Fukushima Daiichi nuclear plant. Marine Pollution Bulletin 169, 112515, doi:https://doi.org/10.1016/j.marpolbul.2021.112515.
 
 2019
