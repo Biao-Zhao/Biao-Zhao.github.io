@@ -95,10 +95,8 @@ Publications
 16. Zhanpeng Zhuang, Yang, Y., Shu, Q., Song, Z., **Zhao, B.**, Yuan, Y., 2023. Variability of non-breaking surface-wave induced mixing and its effects on ocean thermodynamical structure in the northwest Pacific during Typhoon Lekima (2019). *Deep Sea Research Part I*, 202,104178, https://doi.org/10.1016/j.dsr.2023.104178.
 
 17. Yu, X., Liu, L., Sun, C., Jiang, Q., **Zhao, B.**, Zhang, Z., Yu, H., and Wang, B., 2023. CIOFC1.0: a common parallel input/output framework based on C-Coupler2.0, *Geoscientific Model Development*, 16, 6285–6308, https://doi.org/10.5194/gmd-16-6285-2023.
-
-18. Zhao, J., Yang, T., Shu, Q.，Shen, H., Tian, Z., Hao, G., **Zhao, B.**., 2021. Modelling the annual cycle of landfast ice near Zhongshan Station, East Antarctica. *Acta Oceanologica Sinica*, 40, 129–141. https://doi.org/10.1007/s13131-021-1727-0.
-
-19. Zhao, C., Wang, G., Zhang, M., Wang, G., de With, G., Bezhenar, R., Maderich, V., Xia, C., **Zhao, B.**, et al., 2021. Transport and dispersion of tritium from the radioactive water of the Fukushima Daiichi nuclear plant. Marine Pollution Bulletin 169, 112515, doi:https://doi.org/10.1016/j.marpolbul.2021.112515.
+    
+18. Zhao, C., Wang, G., Zhang, M., Wang, G., de With, G., Bezhenar, R., Maderich, V., Xia, C., **Zhao, B.**, et al., 2021. Transport and dispersion of tritium from the radioactive water of the Fukushima Daiichi nuclear plant. Marine Pollution Bulletin 169, 112515, doi:https://doi.org/10.1016/j.marpolbul.2021.112515.
 
 Softwares
 ======
