@@ -44,6 +44,7 @@ Skills
   * Python
   * Linux/Unix Shell
   * GitHub&GitLab
+  * LaTex
 * Numerical Models
   * Atmosphere: WRF, SHiELD
   * Ocean: ROMS, POM, MOM6
@@ -57,6 +58,7 @@ Skills
 * Data Analysis
   * EOF
   * EMD
+  * Power Spectral Analysis
     
 
 Publications 
