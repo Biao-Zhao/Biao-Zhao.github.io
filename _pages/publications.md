@@ -11,6 +11,8 @@ author_profile: true
 
 2026
 ======
+**Zhao, B.**, Kun, G., Joseph, M., Lucas, H., 2026. Transverse Cloud Bands: A Distinct Cloud Organization Pattern in Extratropical Cyclones. *Geophysical Research Letters*. In preparation.
+
 Li, S.<sup>†</sup>, **Zhao, B.<sup>†</sup>**, Shu, q., Ryabinin, V., Ji, D., Qiao, F., Tung, KK., 2026. Forecasts of strong tropical cyclones improved by incorporating ocean waves at air–sea interface. *Communications Earth & Environment*. [https://doi.org/10.1038/s43247-026-03754-y](https://doi.org/10.1038/s43247-026-03754-y).
 
 **Zhao, B.**, Sahlée, E., Du, J., Wu, L., 2026. A Subgrid-Scale Parameterization of wave-structure interactions for Spectral Wave Models: Idealized Simulations in Offshore Wind Farm Conditions. *Journal of Advances in Modeling Earth Systems*, 18, e2025MS005603. [https://doi.org/10.1029/2025MS005603](https://doi.org/10.1029/2025MS005603)
