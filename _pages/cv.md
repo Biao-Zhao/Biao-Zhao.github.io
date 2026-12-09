@@ -64,7 +64,7 @@ Skills
 Publications 
 ======
 <em>The superscript <sup>†</sup> indicates co-first authorship.</em>
-1.  **Zhao, B.**, Kun, G., Joseph, M., Lucas, H., 2026. Transverse Cloud Bands: A Distinct Cloud Organization Pattern in Extratropical Cyclones. *Geophysical Research Letters*. In preparation.
+1.  **Zhao, B.**, Kun, G., Joseph, M., Lucas, H., 2026. Transverse Cloud Bands: A Distinct Cloud Organization Pattern in Extratropical Cyclones. Submitted to *Geophysical Research Letters*.
 
 2.  Li, S.<sup>†</sup>, **Zhao, B.<sup>†</sup>**, Shu, q., Ryabinin, V., Ji, D., Qiao, F., Tung, KK., 2026. Forecasts of strong tropical cyclones improved by incorporating ocean waves at air–sea interface. *Communications Earth & Environment*. https://doi.org/10.1038/s43247-026-03754-y.
 
